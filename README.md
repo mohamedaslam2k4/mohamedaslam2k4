@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Mohamed Aslam H
 
 ### 🚀 Python Backend Developer & Cloud Engineer
-I am a detail-oriented Computer Science and Engineering graduate with a strong technical foundation in Python Backend development and Cloud Engineering. I specialize in architecting robust, scalable backend solutions using Flask, FastAPI, and MongoDB, complemented by responsive frontend integration and GCP cloud deployment.
+[cite_start]I am a detail-oriented Computer Science and Engineering graduate with a strong technical foundation in Python Backend development and Cloud Engineering[cite: 1, 5]. [cite_start]I specialize in architecting robust, scalable backend solutions using Flask, FastAPI, and MongoDB, complemented by responsive frontend integration and GCP cloud deployment[cite: 6, 7].
 
 ---
 
@@ -18,7 +18,7 @@ I am a detail-oriented Computer Science and Engineering graduate with a strong t
 ---
 
 ### 🌐 My Portfolio & Showcase
-🎯 **Want to see my live deployments and interactive dashboards?** 👉 **[Explore My Live Portfolio Website](https://mohamedaslam2k4.github.io/)** 👈
+[cite_start]🎯 **Want to see my live deployments and interactive dashboards?** 👉 **[Explore My Live Portfolio Website](https://mohamedaslam2k4.github.io/)** 👈 [cite: 3]
 
 *Inside you'll find system architectures, functional live demos of my engineering applications, and dynamic case studies.*
 
@@ -26,38 +26,44 @@ I am a detail-oriented Computer Science and Engineering graduate with a strong t
 
 ### 📂 Featured Technical Projects
 
-#### 🔒 Fragment Safe — Cloud Security & File Encryption Platform
-*Python | Flask | GCP | MongoDB | Bootstrap | Cryptography (AES/Blowfish) | RESTful APIs*
-- **Dual-Layer Cryptography:** Architected sequential AES + Blowfish encryption, reducing data vulnerability parameters by 40%.
-- **Multi-Cloud Integration:** Distributed a secure backend across Google Cloud, Dropbox, and Box APIs, cutting transfer latency by 25%.
-- **Fault-Tolerant Erasure Coding:** Implemented a custom algorithm to shred and recover fragments across cloud environments with a 99% success rate.
+#### [cite_start]🔒 [Fragment Safe — Cloud Security & File Encryption Platform](https://fragmentsafe.onrender.com/) [cite: 3, 20]
+*Python | Flask | GCP | MongoDB | Bootstrap | Cryptography (AES/Blowfish) | RESTful APIs* [cite: 25]
+- [cite_start]**Dual-Layer Cryptography:** Architected sequential AES + Blowfish encryption, reducing data vulnerability parameters by 40%[cite: 26].
+- [cite_start]**Multi-Cloud Integration:** Distributed a secure backend across Google Cloud, Dropbox, and Box APIs, cutting transfer latency by 25%[cite: 27].
+- [cite_start]**Fault-Tolerant Erasure Coding:** Implemented a custom algorithm to shred and recover fragments across cloud environments with a 99% success rate[cite: 28].
 
-#### 🛒 Global Mart — Multi-Vendor E-Commerce Platform
-*Python | Flask | MongoDB | JavaScript | HTML5 | CSS3 | Bootstrap*
-- **Role-Based Access Control:** Conceptualized a web application utilizing Flask to support distinct dashboards for buyers and sellers, improving security compliance by 30%.
-- **Inventory Management:** Developed dynamic listing and stock tracking systems that optimized real-time inventory efficiency by 20%.
+#### [cite_start]🛒 [Global Mart — Multi-Vendor E-Commerce Platform](https://global-mart.vercel.app/) [cite: 3, 30]
+*Python | Flask | MongoDB | JavaScript | HTML5 | CSS3 | [cite_start]Bootstrap* [cite: 31]
+- **Role-Based Access Control:** Conceptualized a web application utilizing Flask to support distinct dashboards for buyers and sellers, improving security compliance by 30%[cite: 32].
+- **Inventory Management:** Developed dynamic listing and stock tracking systems that optimized real-time inventory efficiency by 20%[cite: 33].
+
+#### [cite_start]📝 [Daily Journal Manager — Command-Line Diary System](https://github.com/mohamedaslam2k4/Journal_Entry) [cite: 3, 36]
+*Python | File I/O | Datetime Modules | Command-Line Interface (CLI) | [cite_start]CRUD* [cite: 37]
+- [cite_start]**CRUD Functionality:** Created a lightweight CLI tool to seamlessly create, read, and delete private diary entries[cite: 38].
+- [cite_start]**Persistent Storage:** Utilized File I/O operations to securely save and manage data locally in plaintext formats, reducing application memory usage[cite: 39].
+- [cite_start]**Error Handling:** Implemented strict input validation to process user commands smoothly and prevent system crashes[cite: 40].
 
 ---
 
 ### 💼 Professional Experience
 
-- 🛠️ **Backend and Cloud Engineer (Freelance)** | *Cybersecurity and Media Tec*
-  - *Jul 2025 – Present*
-  - Architected core security platforms, integrated multi-cloud APIs, and deployed erasure coding cloud network algorithms.
-- 💻 **Full Stack Developer (Intern)** | *UniConverge Technologies*
-  - *Dec 2024 – Feb 2025*
-  - Engineered seller and buyer dashboards to optimize page-load speeds and real-time tracking metrics.
+- 🛠️ **Backend and Cloud Engineer (Freelance)** | [cite_start]*Cybersecurity and Media Tec* [cite: 46, 47]
+  - [cite_start]*Jul 2025 – Present* [cite: 46]
+  - [cite_start]Architected core security platforms, integrated multi-cloud APIs, and deployed erasure coding cloud network algorithms[cite: 48, 49, 50].
+- 💻 **Full Stack Developer (Intern)** | [cite_start]*UniConverge Technologies* [cite: 41, 42]
+  - [cite_start]*Dec 2024 – Feb 2025* [cite: 43]
+  - [cite_start]Engineered seller and buyer dashboards to optimize page-load speeds and real-time tracking metrics[cite: 44, 45].
 
 ---
 
 ### 🎓 Education & Certifications
 
-- 🎓 **B.E. in Computer Science and Engineering** (CGPA: 8.1) — *Aalim Muhammed Salegh College of Engineering*
+- [cite_start]🎓 **B.E. in Computer Science and Engineering** (CGPA: 8.1) — *Aalim Muhammed Salegh College of Engineering* [cite: 9]
 - 📜 **Certifications:**
-  - Software Engineering Job Simulation — *JPMorgan Chase*
-  - Cybersecurity — *IBM SkillBuilds*
-  - Python Full Stack Development — *Besant Technologies*
-  - MongoDB — *Smart Internz*
+  - [cite_start]Software Engineering Job Simulation — *JPMorgan Chase* [cite: 52]
+  - [cite_start]Cybersecurity — *IBM SkillBuilds* [cite: 56]
+  - [cite_start]Python Full Stack Development — *Besant Technologies* [cite: 54]
+  - [cite_start]MongoDB — *Smart Internz* [cite: 55]
 
 ---
 
