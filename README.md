@@ -18,7 +18,7 @@
 ---
 
 ### 🌐 My Portfolio & Showcase
-🎯 **Want to see my live deployments and interactive dashboards?** 👉 **[Explore My Live Portfolio Website](https://your-portfolio-link-here.com)** 👈
+🎯 **Want to see my live deployments and interactive dashboards?** 👉 **[Explore My Live Portfolio Website](https://mohamedaslam2k4.github.io/)** 👈
 
 *Inside you'll find system architectures, functional live demos of my engineering applications, and dynamic case studies.*
 
